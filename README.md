@@ -21,7 +21,9 @@ A five-skill Codex toolkit for graphic designers, brand designers, website desig
 
 ## Install All Skills
 
-Run:
+For a Codex user, the simplest path is to paste one of the prompts in [docs/codex-prompts.md](docs/codex-prompts.md) after the skills are installed.
+
+For a technical install, run:
 
 ```bash
 bash scripts/install_all.sh
@@ -47,6 +49,8 @@ This clones or updates each skill repo, then installs the skill folders into:
 Use the InnerG Intel creative toolkit to find 20 salons near Philadelphia that need design help.
 Score them, write outreach, create a quick audit for the top 5, build offers, and give me a follow-up tracker.
 ```
+
+More copy/paste prompts are in [docs/codex-prompts.md](docs/codex-prompts.md).
 
 ## Operating Rule
 
